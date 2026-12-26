@@ -1,0 +1,3 @@
+*.bin binary
+*.gif binary
+*.fm2 -text
